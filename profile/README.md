@@ -1,59 +1,28 @@
 <p align="center">
-  <a href="https://rulestrata.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-      <img src="./assets/banner-light.png" alt="RuleStrata. LinkedIn on autopilot. You stay the editor." width="100%">
-    </picture>
-  </a>
+<a href="https://rulestrata.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/hero-dark.png"><img src="./img/hero-light.png" alt="RuleStrata. LinkedIn on autopilot. You stay the editor. Your week planned, written and designed. Nothing goes out without your yes." width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://rulestrata.com"><b>Website</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/company/rulestrata"><b>LinkedIn</b></a>
+<a href="https://rulestrata.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/btn-web-dark.png"><img src="./img/btn-web-light.png" alt="Visit rulestrata.com" width="210"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/rulestrata"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/btn-in-dark.png"><img src="./img/btn-in-light.png" alt="Follow RuleStrata on LinkedIn" width="210"></picture></a>
 </p>
 
-## What RuleStrata is
+<p align="center">
+<a href="https://rulestrata.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/review-dark.png"><img src="./img/review-light.png" alt="Review. One post at a time. Your call. Each draft is shown the way the feed will show it, and claims it could not source are marked before you say yes." width="100%"></picture></a>
+</p>
 
-RuleStrata is a desktop app for founders who should post on LinkedIn and never get round to it.
+<p align="center">
+<a href="https://rulestrata.com"><img src="./img/design.png" alt="Design. Your brand, on every post. Posters and carousels drawn from your own logo, colours and type." width="100%"></a>
+</p>
 
-You set it up once. It then plans your week, drafts each post in your voice and designs the poster or carousel to go with it. You read what it made and say yes, edit or skip. Nothing is published until you approve it.
+<p align="center">
+<a href="https://rulestrata.com"><img src="./img/plan.png" alt="Plan. Every post, draft to published. See what is being written, what needs you and what is booked. Publishing uses LinkedIn&#39;s official API." width="100%"></a>
+</p>
 
-## How it works
+<p align="center">
+<a href="https://rulestrata.com"><img src="./img/promise.png" alt="You have the last word: every AI draft waits for a person. Drafts live with you, on your own computer. It asks, not invents. It sounds like you." width="100%"></a>
+</p>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>1. Plan</h3>
-      Tell it who you are, who you write for and what you want from LinkedIn. It lays out a week of posts around that.
-    </td>
-    <td width="33%" valign="top">
-      <h3>2. Review</h3>
-      Each draft arrives with its design and a note on where every fact came from. Approve it, change it or drop it.
-    </td>
-    <td width="33%" valign="top">
-      <h3>3. Publish</h3>
-      Approved posts go out at the time you picked, through LinkedIn's official API.
-    </td>
-  </tr>
-</table>
-
-## What we hold ourselves to
-
-| | |
-|---|---|
-| **You are the editor** | Every AI draft waits for a person to approve it. There is no switch that turns that off. |
-| **Your drafts stay with you** | Drafts, brand kit and plans are kept on your own computer, not on our servers. |
-| **No invented facts** | A draft may only use what you gave it. Anything it could not source is marked for you to fill in. |
-| **It sounds like you** | The writer learns from your own posts and notes, so the words read as yours. |
-| **Brand in, design out** | Posters and carousels are built from your logo, colours and type without opening a design tool. |
-
-## Status
-
-RuleStrata is in private build for macOS and Windows and is not public yet. The app is closed source.
-
-When it is released, the macOS and Windows downloads will be published in this organisation. Until then, news and early access are at [rulestrata.com](https://rulestrata.com).
-
----
-
-<sub>RuleStrata is a product of Aureus Equity Limited, registered in England and Wales, company number 16569752.</sub>
+<p align="center">
+<b>In private build for macOS and Windows.</b> Downloads will be published here at launch.<br>
+<sub>App screens show sample data. RuleStrata is a product of Aureus Equity Limited, registered in England and Wales, company number 16569752.</sub>
+</p>
