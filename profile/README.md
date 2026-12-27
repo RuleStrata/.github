@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://rulestrata.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/btn-web-dark.png"><img src="./img/btn-web-light.png" alt="Visit rulestrata.com" width="210"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/rulestrata"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/btn-in-dark.png"><img src="./img/btn-in-light.png" alt="Follow RuleStrata on LinkedIn" width="210"></picture></a>
+<a href="https://rulestrata.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/btn-site-dark.png"><img src="./img/btn-site-light.png" alt="Visit rulestrata.com" width="210"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/rulestrata"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/btn-in-dark.png"><img src="./img/btn-in-light.png" alt="Follow RuleStrata on LinkedIn" width="210"></picture></a>
 </p>
 
 <p align="center">
